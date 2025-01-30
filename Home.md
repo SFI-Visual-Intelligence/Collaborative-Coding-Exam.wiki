@@ -55,6 +55,7 @@ from torch.utils.data import Dataset
 class MyDataset(Dataset):
 	def __init__(self, ...):
 		super().__init__()
+                # Fetch data or check if data exists
 		...
 
 	def __len__(self):
