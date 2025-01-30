@@ -60,6 +60,6 @@ class MyDataset(Dataset):
 	def __len__(self):
 		return
 
-	def __getitem(self, id):
+	def __getitem__(self, id):
 		return
 ```
