@@ -4,6 +4,10 @@ We are deciding on a project structure.
 
 Currently we think a structure like the one below looks good:
 
+## Contributing
+
+We try to first PR to the `test` branch, then from `test` branch open PR to `main` branch.
+
 
 ## Project structure
 
