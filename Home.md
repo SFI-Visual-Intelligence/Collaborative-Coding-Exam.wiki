@@ -20,8 +20,8 @@ Currently we think a structure like the one below looks good:
 doc/
 src/
 	utils/
-		metrics.py
-		models.py
+		metrics.py or metrics/
+		models.py or models/
 	data/
 		MNIST/
 		SVHN/
