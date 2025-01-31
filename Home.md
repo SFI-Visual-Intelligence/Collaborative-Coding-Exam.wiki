@@ -64,3 +64,34 @@ class MyDataset(Dataset):
 	def __getitem__(self, id):
 		return
 ```
+
+## Formatting code
+
+`ruff` and `isort` are good alternatives for formatting.
+
+Once installed, either run the formatter using `ruff format somedir/` and `isort format somedir/`.
+
+### Automatically format upon git commit (UNIX-systems)
+
+Alternatively you can set up a pre-commit hook, which will run the formatters automatically once you commit a change locally.
+
+Put:
+
+```sh
+#!/bin/sh
+
+FILES=$(git diff --cached --name-only --diff-filter=ACM | grep '\.py$')
+
+[ -z "$FILES" ] && exit 0
+
+# Format code
+echo "$FILES" | xargs ruff format
+echo "$FILES" | xargs isort format
+
+# Add back the modified files to staging
+echo "$FILES" | xargs git add
+
+exit 0
+```
+
+Into `.git/hooks/pre-commit` in your clone of this repository, then make the script executable: `chmod +x .git/hooks/pre-commit`.
