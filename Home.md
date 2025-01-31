@@ -6,7 +6,7 @@ Currently we think a structure like the one below looks good:
 
 ## Contributing
 
-We try to first PR to the `test` branch, then from `test` branch open PR to `main` branch.
+Changes should preferably first start out as an issue. Then create your own branch and open a pull-request to the `main`branch which would need to be approved by 2 other maintainers.
 
 
 ## Project structure
