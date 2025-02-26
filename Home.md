@@ -8,6 +8,24 @@ Currently we think a structure like the one below looks good:
 
 Changes should preferably first start out as an issue. Then create your own branch and open a pull-request to the `main`branch which would need to be approved by 2 other maintainers.
 
+## Making new tags (and release)
+
+List existing tags:
+```sh
+git tag
+```
+
+make new tag:
+
+```sh
+git tag -a v1.x.x -m "Some tag message"
+```
+
+Push the tag:
+
+```sh
+git push origin v1.x.x
+```
 
 ## Project structure
 
